@@ -1,3 +1,4 @@
 Welcome to the universeAI-Client wiki!
 
-[[Cloning Project Instructions]]
+**[[Cloning Project Instructions]]
+**[[Project Formatting Rules]]
